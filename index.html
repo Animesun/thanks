@@ -17,6 +17,24 @@
   .bounce-in{opacity:0;transform:scale(0.8);animation:bounceIn .8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;}
   @keyframes bounceIn{to{opacity:1;transform:scale(1);}}
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1406880024051799');
+fbq('track', 'PageView');
+fbq('trackCustom', 'llegoalfinal');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1406880024051799&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body class="bg-[#0a0a0a] text-white flex flex-col min-h-screen">
 
@@ -32,8 +50,8 @@
 
     <!-- Titles -->
     <div class="fade-in" style="animation-delay: 0.2s">
-      <h1 class="text-3xl md:text-5xl font-extrabold mb-4">¡Compra Confirmada!</h1>
-      <p class="text-lg md:text-xl text-purple-300 font-medium mb-10">Gracias por tu confianza. Tu orden ha sido procesada con éxito.</p>
+      <h1 class="text-3xl md:text-5xl font-extrabold mb-4">¡Listo!</h1>
+      <p class="text-lg md:text-xl text-purple-300 font-medium mb-10">Los productos que adquiriste ya se encuentran en camino a tu correo.</p>
     </div>
 
     <!-- Next Steps Box -->

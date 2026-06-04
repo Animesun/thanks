@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>¡Gracias por tu compra!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','sans-serif'],heading:['"Space Grotesk"','sans-serif']}}}}</script>
+<style>
+  html,body{background:#0a0a0a;color:#fff;font-family:'Inter',sans-serif;height:100%;}
+  h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif}
+  .fade-in{opacity:0;transform:translateY(24px);animation:fadeIn .8s ease-out forwards;}
+  @keyframes fadeIn{to{opacity:1;transform:translateY(0);}}
+  .bounce-in{opacity:0;transform:scale(0.8);animation:bounceIn .8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;}
+  @keyframes bounceIn{to{opacity:1;transform:scale(1);}}
+</style>
+</head>
+<body class="bg-[#0a0a0a] text-white flex flex-col min-h-screen">
+
+<main class="flex-grow flex items-center justify-center p-4">
+  <div class="max-w-xl w-full text-center">
+    
+    <!-- Success Icon -->
+    <div class="bounce-in bg-green-500/20 text-green-400 w-24 h-24 rounded-full flex items-center justify-center mx-auto mb-8 border-4 border-green-500/30 shadow-[0_0_40px_rgba(34,197,94,0.3)]">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+      </svg>
+    </div>
+
+    <!-- Titles -->
+    <div class="fade-in" style="animation-delay: 0.2s">
+      <h1 class="text-3xl md:text-5xl font-extrabold mb-4">¡Compra Confirmada!</h1>
+      <p class="text-lg md:text-xl text-purple-300 font-medium mb-10">Gracias por tu confianza. Tu orden ha sido procesada con éxito.</p>
+    </div>
+
+    <!-- Next Steps Box -->
+    <div class="fade-in bg-[#111111] border border-white/10 rounded-3xl p-6 md:p-10 text-left shadow-2xl relative overflow-hidden" style="animation-delay: 0.4s">
+      <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-purple-600 to-pink-500"></div>
+      
+      <h2 class="text-xl font-bold mb-6 flex items-center gap-2">
+        <span>📬</span> ¿Qué sigue ahora?
+      </h2>
+      
+      <div class="space-y-6">
+        <div class="flex gap-4">
+          <div class="bg-purple-500/20 text-purple-400 w-8 h-8 rounded-full flex items-center justify-center font-bold shrink-0 mt-0.5">1</div>
+          <div>
+            <p class="font-bold text-white mb-1">Revisa tu correo electrónico</p>
+            <p class="text-sm text-slate-400">Acabamos de enviar los enlaces de acceso al mismo correo que usaste para realizar tus compras.</p>
+          </div>
+        </div>
+        
+        <div class="flex gap-4">
+          <div class="bg-purple-500/20 text-purple-400 w-8 h-8 rounded-full flex items-center justify-center font-bold shrink-0 mt-0.5">2</div>
+          <div>
+            <p class="font-bold text-white mb-1">Busca un correo de Hotmart</p>
+            <p class="text-sm text-slate-400">Hotmart es la plataforma que aloja nuestros productos. El correo vendrá de parte de ellos con tus datos.</p>
+          </div>
+        </div>
+        
+        <div class="flex gap-4">
+          <div class="bg-purple-500/20 text-purple-400 w-8 h-8 rounded-full flex items-center justify-center font-bold shrink-0 mt-0.5">3</div>
+          <div>
+            <p class="font-bold text-white mb-1">Revisa Spam y Promociones</p>
+            <p class="text-sm text-slate-400">A veces los correos se esconden. Si no lo ves en tu bandeja principal en los próximos 5 minutos, revisa esas carpetas de "Correo no deseado".</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Extra Help -->
+    <p class="fade-in text-slate-500 text-xs mt-8" style="animation-delay: 0.6s">
+      El soporte de Hotmart está disponible para ayudarte con tu acceso en todo momento.
+    </p>
+
+  </div>
+</main>
+
+<footer class="py-6 border-t border-white/5 text-center">
+  <p class="text-xs text-slate-700">© El Sublimador Rentable. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
